@@ -22,10 +22,12 @@ App::App(const std::string& commandLine)
 	cube.SetPos({ 10.0f,5.0f,6.0f });
 	redSphere.SetPos({ 0.0f,0.0f,0.0f });
 	greenSphere.SetPos({ 4.0f,4.0f,4.0f });
+	texSphere.SetPos({ 8.0f,8.0f,8.0f });
 
 	cube.LinkTechniques(rg);
 	redSphere.LinkTechniques(rg);
 	greenSphere.LinkTechniques(rg);
+	texSphere.LinkTechniques(rg);
 	light.LinkTechniques(rg);
 	cameras.LinkTechniques(rg);
 
@@ -106,11 +108,8 @@ void App::DoFrame(float dt)
 	cube.Submit(Chan::main);
 	redSphere.Submit(Chan::main);
 	greenSphere.Submit(Chan::main);
+	texSphere.Submit(Chan::main);
 	cameras.Submit(Chan::main);
-
-	cube.Submit(Chan::shadow);
-	redSphere.Submit(Chan::shadow);
-	greenSphere.Submit(Chan::shadow);
 
 	rg.Execute(wnd.Gfx());
 
@@ -121,6 +120,7 @@ void App::DoFrame(float dt)
 	cube.SpawnControlWindow(wnd.Gfx(), "Cube 1");
 	redSphere.SpawnControlWindow(wnd.Gfx(), "RedSphere");
 	greenSphere.SpawnControlWindow(wnd.Gfx(), "GreenSphere");
+	texSphere.SpawnControlWindow(wnd.Gfx(), "TexSphere");
 
 	// present
 	wnd.Gfx().EndFrame();

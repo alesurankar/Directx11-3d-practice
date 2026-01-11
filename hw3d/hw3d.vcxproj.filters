@@ -330,6 +330,9 @@
     <ClCompile Include="cnpy.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="TexturedSphere.cpp">
+      <Filter>Source Files\Drawable</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Drawable.h">
@@ -677,6 +680,9 @@
     <ClInclude Include="cnpy.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="TexturedSphere.h">
+      <Filter>Header Files\Drawable</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="hw3d.rc">
@@ -701,7 +707,6 @@
     <None Include="process.json">
       <Filter>Other</Filter>
     </None>
-    <None Include="imgui_default.ini" />
     <None Include="LightVectorData.hlsli">
       <Filter>Shader\Common</Filter>
     </None>

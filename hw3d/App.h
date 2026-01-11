@@ -7,6 +7,7 @@
 #include "TestCube.h"
 #include "ScriptCommander.h"
 #include "BlurOutlineRenderGraph.h"
+#include "TexturedSphere.h"
 
 class App
 {
@@ -30,4 +31,5 @@ private:
 	TestCube cube{ wnd.Gfx(),4.0f };
 	SolidSphere redSphere{ wnd.Gfx(), 1.0f, {1.0f, 0.0f, 0.0f} };
 	SolidSphere greenSphere{ wnd.Gfx(), 1.0f, {0.0f, 1.0f, 0.0f} };
+	TexturedSphere texSphere{ wnd.Gfx(), 1.0f};
 };
